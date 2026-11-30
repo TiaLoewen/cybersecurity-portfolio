@@ -32,8 +32,22 @@ I am an aspiring cybersecurity professional based in British Columbia, Canada, p
 - Incident response
 - SIEM tools
 
-## Projects
-Coming soon as I complete practical cybersecurity labs and independent security projects.
+## Completed Projects
+
+### 1. Phishing Email Investigation
+
+- Completed: November 30, 2026
+- Risk classification: High
+- Project type: Independent educational simulation
+
+**Skills demonstrated:**
+- Phishing detection
+- Social engineering analysis
+- Domain and URL analysis
+- Risk assessment
+- Incident reporting
+
+[View Full Investigation Report](phishing-email-analysis/README.md)
 
 ## Career Objectives
 - Earn industry-recognized certifications
