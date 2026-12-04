@@ -1,7 +1,12 @@
 # Cybersecurity Portfolio
 
-## About Me
-I am an aspiring cybersecurity professional based in British Columbia, Canada, pursuing a career as a Security Operations Centre (SOC) Analyst.
+## Professional Statement
+
+I am an aspiring cybersecurity professional with a strong interest in threat detection, security investigations and the protection of sensitive information. I bring attention to detail, analytical thinking and a commitment to continuous learning, which I am developing through the Google Cybersecurity Professional Certificate and practical portfolio projects.
+
+Through an independent phishing investigation, I have practised identifying suspicious indicators, assessing potential risks and recommending appropriate security precautions. I am continuing to build my knowledge of network security, security monitoring, Linux, SQL and Python, with the aim of applying these skills to real-world technical challenges.
+
+I value integrity and the protection of people and organizations. My goal is to begin my career in IT support and progress into security operations, contributing to reliable systems, effective threat detection and the reduction of cybersecurity risks. I am committed to developing the technical expertise and professional judgment needed to support an organization’s security objectives.
 
 ## Education and Certifications
 
